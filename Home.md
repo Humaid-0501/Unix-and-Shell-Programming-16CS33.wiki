@@ -1,4 +1,7 @@
 # Welcome to the Unix-and-Shell-Programming-16CS33 wiki!
+Name- Humaid Desai
+USN- 2GI17CS043
+Roll no-47
 
 ## Command
 ## **efibootmgr:**
