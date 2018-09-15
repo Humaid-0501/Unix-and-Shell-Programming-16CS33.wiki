@@ -9,8 +9,8 @@ This command allows you to view the default boot entry (BootCurrent), boot order
 
 ## Options:
 ### **-a**
-Sets a boot entry active. A boot entry followed by asterisk indicates that it’s active. Otherwise it’s inactive. To set a boot entry active, run: `sudo efibootmgr -b <bootnum> -a`
+Sets a boot entry active. A boot entry followed by asterisk indicates that it’s active. Otherwise it’s inactive. To set a boot entry active, run: **`sudo efibootmgr -b <bootnum> -a`**
 
 ### **-b**
--b option specify the boot number.-B option deletes that boot number. Let’s say you have installed multiple Linux distributions on a hard disk so you have multiple boot entries just like the above screenshot. And now you deleted a Linux distro but the boot entry is still there. To remove the respective boot entry, run: `sudo efibootmgr -b <bootnum> -B`
+-b option specify the boot number.-B option deletes that boot number. Let’s say you have installed multiple Linux distributions on a hard disk so you have multiple boot entries just like the above screenshot. And now you deleted a Linux distro but the boot entry is still there. To remove the respective boot entry, run: **`sudo efibootmgr -b <bootnum> -B`**
 
